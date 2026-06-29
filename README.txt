@@ -5,5 +5,5 @@ Stack propuesto:
 - Descubrimiento y recolección: Python (con nmap, psutil, WMI/pywinrm para Windows, paramiko/SSH para Linux)
 - Base de datos: PostgreSQL o SQLite (para empezar)
 - API/Backend: FastAPI (Python)
-- Frontend: HTML/CSS/JS básico o Vue.js/React si quieres profundizar
+- Frontend: HTML/CSS/JS básico o Vue.js/React
 - Despliegue: Docker + Docker Compose
